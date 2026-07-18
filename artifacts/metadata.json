@@ -1,0 +1,26 @@
+{
+  "chosen_model": "GradientBoosting",
+  "features_used": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary",
+    "Satisfaction Score",
+    "Point Earned",
+    "BalanceSalaryRatio",
+    "HasZeroBalance",
+    "TenureByAge",
+    "ProductsPerTenure",
+    "Geography",
+    "Gender",
+    "Card Type",
+    "AgeGroup"
+  ],
+  "excluded_leakage_column": "Complain",
+  "target": "Exited",
+  "test_roc_auc": 0.8758
+}

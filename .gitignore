@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Model artifacts (can be large -- regenerate via pipeline instead of committing)
+*.joblib
+*.pkl
+
+# OS
+.DS_Store
