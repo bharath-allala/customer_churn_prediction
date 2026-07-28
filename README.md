@@ -23,34 +23,6 @@ evaluation, and a saved deployable model.
 └── README.md
 ```
 
-Note: the trained `churn_model_pipeline.joblib` file is **not** committed
-(see `.gitignore`) — regenerate it locally by running the pipeline, since
-committing binary model files bloats repo size and diffs. Remove the
-`*.joblib` line from `.gitignore` if you'd rather version it directly, or
-use [Git LFS](https://git-lfs.com/) for larger models.
-
-## Setup
-
-```bash
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-## Usage
-
-**Notebook** (recommended for exploring):
-```bash
-jupyter notebook notebooks/churn_pipeline.ipynb
-```
-
-**Script** (for CI/automation):
-```bash
-python src/churn_pipeline.py
-```
-
-Both read `data/CustomerChurnRecords.csv` and write results to `artifacts/`.
-
 ## What the pipeline does
 
 1. Drops non-predictive identifier columns (`RowNumber`, `CustomerId`, `Surname`)
@@ -75,7 +47,3 @@ both versions for comparison, but only the leakage-free model
 |---|---|---|
 | With `Complain` | Random Forest | 0.9996 (inflated — leakage) |
 | Without `Complain` | Gradient Boosting | ~0.88 (realistic) |
-
-## License
-
-Add a license of your choice (e.g. MIT) before making this repo public.
